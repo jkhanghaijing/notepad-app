@@ -1,0 +1,8 @@
+{
+  "name": "notepad-app",
+  "version": "1.0.0",
+  "description": "A simple notepad app",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
